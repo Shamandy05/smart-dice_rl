@@ -22,8 +22,11 @@ Verified with Python 3.12, Gymnasium 1.4.0, Stable-Baselines3 2.9.2, PyTorch 2.1
 | Smoke test (5 % budget, 1 seed → `results_smoke/`, **not** final) | `python -m experiments.run_all --smoke` |
 | Advanced challenges 1–6 | `python -m challenges.run_challenges --which 1 2 3 4 5 6` (≈40 min; `--quick` for smoke) |
 | Demonstration | `python demo.py --exp exp1` (add `--drl` for DQN/PPO/A2C) |
+<<<<<<< HEAD
 | Interactive game UI (play, watch agents, compare) | `streamlit run app.py` (step-by-step guide: [HOW_TO_RUN.md](HOW_TO_RUN.md)) |
 | Learn the whole project in simple terms (discussion prep) | read [PROJECT_GUIDE.md](PROJECT_GUIDE.md) |
+=======
+>>>>>>> e1a286b79d79431a96082aef2fdd35b0cb2e0916
 
 Outputs: `results/metrics/summary.{md,csv}`, per-run `results/metrics/*.json`, training histories `results/logs/`,
 models and Q-tables `results/trained_models/`, plots `results/plots/`, boards `results/boards/*.json`, challenge results `results/challenges/`,
