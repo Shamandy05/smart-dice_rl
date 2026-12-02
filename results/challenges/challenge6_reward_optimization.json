@@ -1,0 +1,44 @@
+{
+ "official": {
+  "mean_moves": 7.0,
+  "success_rate": 100.0,
+  "official_reward": 157.0,
+  "converged_seeds": "3/3",
+  "mean_converge_episodes": 133.33333333333334
+ },
+ "goal_only (sparse)": {
+  "mean_moves": 5.0,
+  "success_rate": 100.0,
+  "official_reward": 118.33333333333333,
+  "converged_seeds": "3/3",
+  "mean_converge_episodes": 50.0
+ },
+ "heavy_step_penalty (-5)": {
+  "mean_moves": 8.0,
+  "success_rate": 100.0,
+  "official_reward": 158.0,
+  "converged_seeds": "3/3",
+  "mean_converge_episodes": 183.33333333333334
+ },
+ "potential_shaping (0.5*pos)": {
+  "mean_moves": 7.666666666666667,
+  "success_rate": 100.0,
+  "official_reward": 157.66666666666666,
+  "converged_seeds": "3/3",
+  "mean_converge_episodes": 166.66666666666666
+ },
+ "ladder_bonus (+60)": {
+  "mean_moves": 200.0,
+  "success_rate": 0.0,
+  "official_reward": 59.0,
+  "converged_seeds": "0/3",
+  "mean_converge_episodes": null
+ },
+ "official_reward_on_exploitable_board_exp2_seed22": {
+  "bfs_min_moves": 3,
+  "dp_max_return_in_200_steps": 1420.0,
+  "mean_moves": 135.66666666666666,
+  "success_rate": 33.333333333333336,
+  "official_reward": 926.6666666666666
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "exp": "exp2",
+ "bfs_min_moves": 4,
+ "bfs_path": [
+  [
+   1,
+   3
+  ],
+  [
+   13,
+   2
+  ],
+  [
+   41,
+   3
+  ],
+  [
+   44,
+   6
+  ]
+ ],
+ "bfs_path_return": 139.0,
+ "dp_max_return": 140.0,
+ "random": {
+  "mean_moves": 17.275,
+  "std_moves": 8.811320843097247,
+  "mean_moves_success": 17.275,
+  "success_rate": 100.0,
+  "mean_reward": 51.41,
+  "std_reward": 61.69644965474107,
+  "n_episodes": 200
+ }
+}

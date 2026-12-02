@@ -1,0 +1,19 @@
+{
+ "algo": "A2C",
+ "exp": "exp3",
+ "seed": 0,
+ "final": {
+  "mean_moves": 21.0,
+  "std_moves": 0.0,
+  "mean_moves_success": 21.0,
+  "success_rate": 100.0,
+  "mean_reward": 143.0,
+  "std_reward": 0.0,
+  "n_episodes": 200
+ },
+ "convergence": null,
+ "converged": false,
+ "train_seconds": 12.390260219573975,
+ "training_episodes_total": 164,
+ "smoke": true
+}

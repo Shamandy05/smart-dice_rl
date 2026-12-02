@@ -1,0 +1,2 @@
+C5 N=100 (BFS 4): Q-Learning success=100% moves=4.0 | DQN success=100% moves=4.0  [budget 153000 steps]
+C5 N=200 (BFS 3): Q-Learning success=100% moves=9.0 | DQN success=100% moves=8.0  [budget 153000 steps]

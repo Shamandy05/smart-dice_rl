@@ -1,0 +1,23 @@
+{
+ "algo": "SARSA",
+ "exp": "exp3",
+ "seed": 2,
+ "final": {
+  "mean_moves": 8.0,
+  "std_moves": 0.0,
+  "mean_moves_success": 8.0,
+  "success_rate": 100.0,
+  "mean_reward": 156.0,
+  "std_reward": 0.0,
+  "n_episodes": 200
+ },
+ "convergence": {
+  "episodes": 100,
+  "timesteps": 4027,
+  "index": 1
+ },
+ "converged": true,
+ "train_seconds": 1.2465975284576416,
+ "training_episodes_total": 6000,
+ "smoke": false
+}

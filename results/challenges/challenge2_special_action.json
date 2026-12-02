@@ -1,0 +1,60 @@
+{
+ "exp2": {
+  "learned_shield_policy": {
+   "mean_moves": 15.92,
+   "std_moves": 8.306633335897834,
+   "mean_moves_success": 15.92,
+   "success_rate": 100.0,
+   "mean_reward": 62.152131147540985,
+   "std_reward": 59.105871698408286,
+   "n_episodes": 3050
+  },
+  "never_use_shield": {
+   "mean_moves": 17.501967213114753,
+   "std_moves": 9.246044580920408,
+   "mean_moves_success": 17.501967213114753,
+   "success_rate": 100.0,
+   "mean_reward": 50.94327868852459,
+   "std_reward": 64.8248767954501,
+   "n_episodes": 3050
+  },
+  "shield_at_first_snake": {
+   "mean_moves": 15.92,
+   "std_moves": 8.306633335897834,
+   "mean_moves_success": 15.92,
+   "success_rate": 100.0,
+   "mean_reward": 62.152131147540985,
+   "std_reward": 59.105871698408286,
+   "n_episodes": 3050
+  }
+ },
+ "exp3": {
+  "learned_shield_policy": {
+   "mean_moves": 30.42065573770492,
+   "std_moves": 24.165042484103616,
+   "mean_moves_success": 30.25369215621923,
+   "success_rate": 99.90163934426229,
+   "mean_reward": 39.818688524590165,
+   "std_reward": 101.34776475695384,
+   "n_episodes": 3050
+  },
+  "never_use_shield": {
+   "mean_moves": 40.609180327868856,
+   "std_moves": 29.074681357659777,
+   "mean_moves_success": 40.50459317585302,
+   "success_rate": 99.9344262295082,
+   "mean_reward": -2.2278688524590162,
+   "std_reward": 119.87410969073653,
+   "n_episodes": 3050
+  },
+  "shield_at_first_snake": {
+   "mean_moves": 30.646229508196722,
+   "std_moves": 24.433323667800963,
+   "mean_moves_success": 30.479488021004265,
+   "success_rate": 99.90163934426229,
+   "mean_reward": 39.075081967213116,
+   "std_reward": 102.3398001296028,
+   "n_episodes": 3050
+  }
+ }
+}

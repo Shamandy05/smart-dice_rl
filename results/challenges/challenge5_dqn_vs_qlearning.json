@@ -1,0 +1,71 @@
+{
+ "N=400": {
+  "bfs_min_moves": 13,
+  "tabular_q": {
+   "mean_moves": 24.0,
+   "std_moves": 0.0,
+   "mean_moves_success": 24.0,
+   "success_rate": 100.0,
+   "mean_reward": 119.0,
+   "std_reward": 0.0,
+   "n_episodes": 200
+  },
+  "dqn": {
+   "mean_moves": 18.0,
+   "std_moves": 0.0,
+   "mean_moves_success": 18.0,
+   "success_rate": 100.0,
+   "mean_reward": 125.0,
+   "std_reward": 0.0,
+   "n_episodes": 200
+  },
+  "tabular_episodes": 5820,
+  "budget_timesteps": 153000
+ },
+ "N=100": {
+  "bfs_min_moves": 4,
+  "tabular_q": {
+   "mean_moves": 4.0,
+   "std_moves": 0.0,
+   "mean_moves_success": 4.0,
+   "success_rate": 100.0,
+   "mean_reward": 139.0,
+   "std_reward": 0.0,
+   "n_episodes": 200
+  },
+  "dqn": {
+   "mean_moves": 4.0,
+   "std_moves": 0.0,
+   "mean_moves_success": 4.0,
+   "success_rate": 100.0,
+   "mean_reward": 139.0,
+   "std_reward": 0.0,
+   "n_episodes": 200
+  },
+  "tabular_episodes": 6000,
+  "budget_timesteps": 153000
+ },
+ "N=200": {
+  "bfs_min_moves": 3,
+  "tabular_q": {
+   "mean_moves": 9.0,
+   "std_moves": 0.0,
+   "mean_moves_success": 9.0,
+   "success_rate": 100.0,
+   "mean_reward": 155.0,
+   "std_reward": 0.0,
+   "n_episodes": 200
+  },
+  "dqn": {
+   "mean_moves": 8.0,
+   "std_moves": 0.0,
+   "mean_moves_success": 8.0,
+   "success_rate": 100.0,
+   "mean_reward": 156.0,
+   "std_reward": 0.0,
+   "n_episodes": 200
+  },
+  "tabular_episodes": 6000,
+  "budget_timesteps": 153000
+ }
+}

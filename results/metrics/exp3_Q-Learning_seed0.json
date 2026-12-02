@@ -1,0 +1,23 @@
+{
+ "algo": "Q-Learning",
+ "exp": "exp3",
+ "seed": 0,
+ "final": {
+  "mean_moves": 7.0,
+  "std_moves": 0.0,
+  "mean_moves_success": 7.0,
+  "success_rate": 100.0,
+  "mean_reward": 157.0,
+  "std_reward": 0.0,
+  "n_episodes": 200
+ },
+ "convergence": {
+  "episodes": 200,
+  "timesteps": 6421,
+  "index": 3
+ },
+ "converged": true,
+ "train_seconds": 1.1925582885742188,
+ "training_episodes_total": 6000,
+ "smoke": false
+}

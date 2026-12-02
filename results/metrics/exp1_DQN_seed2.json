@@ -1,0 +1,23 @@
+{
+ "algo": "DQN",
+ "exp": "exp1",
+ "seed": 2,
+ "final": {
+  "mean_moves": 3.0,
+  "std_moves": 0.0,
+  "mean_moves_success": 3.0,
+  "success_rate": 100.0,
+  "mean_reward": 119.0,
+  "std_reward": 0.0,
+  "n_episodes": 200
+ },
+ "convergence": {
+  "episodes": 1442,
+  "timesteps": 12000,
+  "index": 5
+ },
+ "converged": true,
+ "train_seconds": 19.18567728996277,
+ "training_episodes_total": 6752,
+ "smoke": false
+}

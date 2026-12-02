@@ -1,0 +1,20 @@
+{
+ "PPO_fixed_board": {
+  "mean_moves": 131.28,
+  "success_rate": 35.0,
+  "mean_reward": -1230.72,
+  "mean_bfs_moves": 2.86
+ },
+ "PPO_new_board_each_episode": {
+  "mean_moves": 3.33,
+  "success_rate": 100.0,
+  "mean_reward": 125.6,
+  "mean_bfs_moves": 2.86
+ },
+ "Tabular_Q_fixed_board": {
+  "mean_moves": 81.26,
+  "success_rate": 61.0,
+  "mean_reward": -718.89,
+  "mean_bfs_moves": 2.86
+ }
+}

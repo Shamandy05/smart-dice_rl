@@ -1,0 +1,32 @@
+{
+ "exp1": {
+  "mean_moves": 19.135841584158417,
+  "std_moves": 14.717772732065345,
+  "mean_moves_success": 19.135841584158417,
+  "success_rate": 100.0,
+  "mean_reward": 42.015841584158416,
+  "std_reward": 73.7431221598048,
+  "n_episodes": 5050,
+  "bfs_min_moves_if_agent_chooses_dice": 3
+ },
+ "exp2": {
+  "mean_moves": 17.437227722772278,
+  "std_moves": 9.251733593910753,
+  "mean_moves_success": 17.437227722772278,
+  "success_rate": 100.0,
+  "mean_reward": 52.03128712871287,
+  "std_reward": 62.78714167510286,
+  "n_episodes": 5050,
+  "bfs_min_moves_if_agent_chooses_dice": 4
+ },
+ "exp3": {
+  "mean_moves": 40.624158415841585,
+  "std_moves": 29.380031787867292,
+  "mean_moves_success": 40.40293476105493,
+  "success_rate": 99.86138613861387,
+  "mean_reward": -3.3928712871287128,
+  "std_reward": 123.48653555765884,
+  "n_episodes": 5050,
+  "bfs_min_moves_if_agent_chooses_dice": 5
+ }
+}

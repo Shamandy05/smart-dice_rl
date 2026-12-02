@@ -1,0 +1,22 @@
+{
+ "exp1_vs_greedy": {
+  "trained_win_rate": 100.0,
+  "random_agent_win_rate": 2.9268292682926833,
+  "trained_mean_turns": 3.4834146341463414
+ },
+ "exp1_vs_random": {
+  "trained_win_rate": 98.78048780487805,
+  "random_agent_win_rate": 42.73170731707317,
+  "trained_mean_turns": 3.234146341463415
+ },
+ "exp3_vs_greedy": {
+  "trained_win_rate": 100.0,
+  "random_agent_win_rate": 4.2439024390243905,
+  "trained_mean_turns": 7.0
+ },
+ "exp3_vs_random": {
+  "trained_win_rate": 89.5609756097561,
+  "random_agent_win_rate": 45.1219512195122,
+  "trained_mean_turns": 8.622439024390244
+ }
+}
